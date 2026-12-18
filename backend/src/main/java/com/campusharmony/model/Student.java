@@ -1,7 +1,7 @@
 package com.campusharmony.model;
 
 /**
- * Student class extending Person and implementing Comparable for natural sorting by roll.
+ * Student model extending Person with roll-based sorting.
  */
 public class Student extends Person implements Comparable<Student> {
     private String roll;

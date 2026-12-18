@@ -1,7 +1,7 @@
 package com.campusharmony.model;
 
 /**
- * Teacher class extending Person. Demonstrates inheritance and method overriding.
+ * Teacher model extending Person.
  */
 public class Teacher extends Person {
     private String teacherCode;

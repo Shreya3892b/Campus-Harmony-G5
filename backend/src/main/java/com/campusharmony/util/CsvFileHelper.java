@@ -16,10 +16,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Handles File I/O operations:
- * - Character streams (FileWriter, FileReader) for CSV export/import
- * - Byte streams (FileOutputStream, FileInputStream) for summary backup
- * - StreamTokenizer for counting words and numbers in a file
+ * Utility for CSV export/import, byte report I/O, and token counting.
  */
 public class CsvFileHelper {
 

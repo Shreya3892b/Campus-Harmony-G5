@@ -5,8 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Generic class with a bounded type parameter (<T extends Person>).
- * Demonstrates Generics, diamond operator <>, generic methods, and wildcards.
+ * Generic in-memory repository for Person records and subclasses.
  */
 public class GenericRepository<T extends Person> {
     private final List<T> items = new ArrayList<>();

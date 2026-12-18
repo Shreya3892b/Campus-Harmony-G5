@@ -16,7 +16,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Pure JDBC helper using DriverManager, Connection, Statement, PreparedStatement, and ResultSet.
+ * JDBC helper for MySQL student and course CRUD operations.
  * Reads optional DB credentials from environment variables or ../.env file.
  */
 public class DatabaseHelper {

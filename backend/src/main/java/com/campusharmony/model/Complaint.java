@@ -1,7 +1,7 @@
 package com.campusharmony.model;
 
 /**
- * Student complaint/grievance model implementing Comparable by priority (1=High, 2=Medium, 3=Low).
+ * Student complaint ticket ordered by priority (1 = High, 2 = Medium, 3 = Low).
  */
 public class Complaint implements Comparable<Complaint> {
     private int id;

@@ -21,7 +21,7 @@ import java.util.Map;
 import java.util.Scanner;
 
 /**
- * Main interactive console application for Campus Harmony (Core Java).
+ * Main interactive console application for Campus Harmony.
  */
 public class CampusHarmonyApp {
 
@@ -34,7 +34,7 @@ public class CampusHarmonyApp {
         Scanner scanner = new Scanner(System.in);
 
         System.out.println("===================================================");
-        System.out.println("   CAMPUS HARMONY - CORE JAVA CONSOLE SYSTEM");
+        System.out.println("   CAMPUS HARMONY - ACADEMIC MANAGEMENT SYSTEM");
         System.out.println("===================================================");
 
         boolean running = true;

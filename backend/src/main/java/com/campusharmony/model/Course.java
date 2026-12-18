@@ -1,7 +1,7 @@
 package com.campusharmony.model;
 
 /**
- * Represents an academic course offered in a semester.
+ * Course model representing an academic subject offered in a semester.
  */
 public class Course implements Displayable {
     private String code;

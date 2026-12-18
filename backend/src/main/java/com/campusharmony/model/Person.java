@@ -1,8 +1,7 @@
 package com.campusharmony.model;
 
 /**
- * Abstract base class for campus users (Student, Teacher).
- * Demonstrates inheritance, abstraction, encapsulation, and static counter.
+ * Base class for campus members (Student and Teacher).
  */
 public abstract class Person implements Displayable {
     private static int totalPersons = 0;

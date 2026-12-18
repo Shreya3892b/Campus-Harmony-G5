@@ -14,7 +14,7 @@ import java.io.File;
 import java.util.List;
 
 /**
- * Simple Core Java verification tests (no external test framework required).
+ * Verification test runner for Campus Harmony modules.
  */
 public class CampusHarmonyTest {
 
@@ -110,7 +110,7 @@ public class CampusHarmonyTest {
         service.removeStudentByRoll("24IT010");
         check("Iterator removal restores count to 5", service.getAllStudents().size() == 5);
 
-        System.out.println("\nSummary: " + passed + " passed, " + failed + " failed.");
+        System.out.println("\nVerification Summary: " + passed + " passed, " + failed + " failed.");
         if (failed > 0) {
             System.exit(1);
         }

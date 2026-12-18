@@ -1,7 +1,7 @@
 package com.campusharmony.model;
 
 /**
- * Stores 5 subject marks for a student using a 1D array and computes total, average, and grade.
+ * Stores 5 subject scores and computes total, average, and letter grade.
  */
 public class MarksRecord {
     public static final String[] SUBJECT_NAMES = {

@@ -7,7 +7,7 @@
     <groupId>com.campusharmony</groupId>
     <artifactId>campus-harmony-backend</artifactId>
     <version>1.0.0</version>
-    <name>Campus Harmony Core Java Backend</name>
+    <name>Campus Harmony Backend</name>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>

@@ -29,7 +29,7 @@ import java.util.TreeSet;
 import java.util.stream.Collectors;
 
 /**
- * Core campus management logic using simple loops and Java Collections Framework.
+ * Core campus management service using collections, loops, 2D arrays, and streams.
  */
 public class CampusService {
 
@@ -263,7 +263,7 @@ public class CampusService {
         return matched;
     }
 
-    // Stream API using syllabus operations: filter, map, sorted, distinct, limit, skip
+    // Stream API operations: filter, map, sorted, distinct, limit, skip
     public List<Student> getDefaulters(double threshold) {
         return students.stream()
                 .filter(s -> attendanceMap.get(s.getRoll()).isDefaulter(threshold))

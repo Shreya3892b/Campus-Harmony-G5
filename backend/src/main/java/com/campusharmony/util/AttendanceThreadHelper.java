@@ -1,10 +1,7 @@
 package com.campusharmony.util;
 
 /**
- * Demonstrates Core Java Multithreading:
- * - Thread & Runnable, start(), sleep(), join(), priorities, daemon thread, lifecycle state
- * - synchronized method preventing race conditions (with StringBuffer)
- * - wait() and notify() for simple producer-consumer coordination
+ * Thread synchronization and producer-consumer notice helper.
  */
 public class AttendanceThreadHelper {
 

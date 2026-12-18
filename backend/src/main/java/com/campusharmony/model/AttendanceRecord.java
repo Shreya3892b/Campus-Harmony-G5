@@ -1,7 +1,7 @@
 package com.campusharmony.model;
 
 /**
- * Tracks a student's total, attended, and absent classes.
+ * Tracks total classes, attended classes, and attendance percentage for a student.
  */
 public class AttendanceRecord {
     private String studentRoll;
